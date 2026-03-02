@@ -1,0 +1,12 @@
+<h1>Simple E-commerce Store</h1>
+<h2>CodeAlpha Internship Project</h2>
+
+{% for p in products %}
+<p>{{ p.name }} - ₹{{ p.price }}</p>
+
+<a href="/add/{{ p.id }}">Add to Cart</a>
+<hr>
+
+{% endfor %}
+
+<a href="/cart">Go to Cart</a>
